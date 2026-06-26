@@ -1,0 +1,10 @@
+node_modules/
+.vercel
+.env*
+.env.local
+
+# Tencent Cloud EdgeOne
+.env
+.edgeone/*
+.tef_dist/*
+  
